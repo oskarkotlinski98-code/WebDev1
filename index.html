@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="./js/app.js" type="module" ></script>
+    <link rel="stylesheet" href="./styles/style.css">
+    <style>
+@import url('https://fonts.googleapis.com/css2?family=Modak&display=swap');
+</style>
+    <title>Document</title>
+</head>
+<body>
+    <main class="quiz">
+
+
+        <section id="start_screen" class="screen active">
+            <h2>Select Quiz</h2>
+            <div id="quiz_List"></div>
+           
+            </div>
+        </section>
+
+        <section id="quiz_screen" class="screen">
+        <h2 id="question_text"> question</h2>
+        <div id="answers">
+            <button id="answerBtnOne">1</button>
+            <button id="answerBtnTwo">2</button>
+            <button id="answerBtnThree">3</button>
+            <button id="answerBtnFour">4</button>
+        </div>
+        </section>
+
+        <section id="end_screen" class="screen">
+            <h2>Score</h2>
+            <p id="score_text"></p>
+            <button id="reset_Btn">Back to menu</button>
+        </section>
+
+</main>
+</body>
+</html>
